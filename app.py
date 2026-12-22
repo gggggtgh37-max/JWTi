@@ -360,7 +360,7 @@ def generate_jwt_with_info(uid: str, password: str):
         "region": profile.get("region") or region or "N/A",
         "status": "success",
         "time": f"{elapsed:.2f}s",
-        "jwt_token": jwt_token,
+        "token": jwt_token,
     }
 
 # ============================================================
